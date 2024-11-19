@@ -53,7 +53,7 @@ This wiki is your comprehensive guide to all the features and functionalities av
 
 * Overlay Options: Apply various overlays to see market prices, climate data, and agricultural trends.
 
-## FAQ
+## FAQs
 * Q: How secure is the decentralized chat?
 * A: Our chat system uses advanced encryption and decentralized network protocols to ensure your communications are private and secure.
 
