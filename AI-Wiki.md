@@ -28,6 +28,10 @@ This wiki is your comprehensive guide to all the features and functionalities av
 
 * Ensuring no layout issues for a seamless browsing experience.
 
+* Enhancing the decentralized chat page with the ability to notify users when a new message is received.
+
+* Redesigning the user interface of the emails sent to users upon requesting a login.
+
 ## How to Use
 ### Decentralized Chat
 * Accessing the Chat: Navigate to the "Chat" section in the main menu.
